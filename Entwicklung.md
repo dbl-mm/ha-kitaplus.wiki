@@ -11,11 +11,14 @@ Die Tests laufen ausschließlich mit **anonymisierten** Beispieldaten (`tests/fi
 
 ### Neue Version veröffentlichen
 ```bash
-python3 scripts/bump_version.py 0.2.0        # setzt die Version in manifest.json
+python3 scripts/bump_version.py 0.2.0        # setzt die Version in manifest.json, in den Blueprints und Dashboards
 # CHANGELOG.md ergänzen, committen und pushen, dann:
 git tag v0.2.0 && git push origin v0.2.0     # startet .github/workflows/release.yml
 ```
 Der Workflow prüft, dass Tag und `manifest.json` übereinstimmen, lässt die Tests laufen, baut `kitaplus.zip` und erstellt das GitHub-Release. Erst damit erscheint das Update in HACS.
+
+### Versionen in Blueprints und Dashboards
+Jeder Blueprint endet in seiner Beschreibung mit „Version X · benötigt KitaPlus ab Y · Home Assistant ab Z“, und jede Dashboard-Datei beginnt mit einem Kommentar „Version X · benötigt KitaPlus ab Y“. X ist die Version des Releases, aus dem die Datei stammt. Y ist die älteste Version der Integration, mit der die Datei funktioniert. Prüfe nach einem Update der Integration, ob du auch die Blueprints und das Dashboard neu importieren solltest: Steht dort eine neuere Version als bei dir, hilft ein erneuter Import. `bump_version.py` schreibt die Angaben, und die Tests schlagen fehl, wenn eine veraltet ist.
 
 ## Qualitätsstufe
 
@@ -30,4 +33,3 @@ Die Integration erfüllt nach eigener Prüfung alle Regeln der [Home Assistant Q
 *English summary:* Unofficial, read-only Home Assistant integration for the kitaplus parent app. It uses the app's own endpoints, which can change at any time. Sign-in is one attempt per submit, pauses for 15 minutes after two failures, shows KitaPlus' own message, and never stores your password. Use at your own risk.
 
 > Diese Seite spiegelt die Projektdokumentation. Maßgeblich ist das [README](https://github.com/dbl-mm/ha-kitaplus/blob/main/README.md) im Repository.
-
