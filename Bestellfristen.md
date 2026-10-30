@@ -5,12 +5,12 @@ Jede Kita legt selbst fest, **bis wann** Essen bestellt oder abbestellt werden k
 1. **Was KitaPlus meldet:** Pro Mahlzeit sagt der Server, ob sie **noch bestellbar** ist.
 2. **Was du einträgst (empfohlen):** die Frist deiner Kita, einmal. Dann wird alles auf die Minute genau.
 
-| Bestellstatus | Bedeutung |
-|---|---|
-| **Bestellt** | Es ist etwas bestellt. |
-| **Offen** | Es gibt Essen, nichts ist bestellt, und es kann **noch** bestellt werden. |
-| **Frist verpasst** | Es gibt Essen, nichts ist bestellt, und die Frist ist **vorbei**. Daran lässt sich nichts mehr ändern. |
-| **Kein Essen** | An diesem Tag wird kein Essen angeboten. |
+Die vier Zustände des Bestellstatus:
+
+- **Bestellt** — Es ist etwas bestellt.
+- **Offen** — Es gibt Essen, nichts ist bestellt, und es kann **noch** bestellt werden.
+- **Frist verpasst** — Es gibt Essen, nichts ist bestellt, und die Frist ist **vorbei**. Daran lässt sich nichts mehr ändern.
+- **Kein Essen** — An diesem Tag wird kein Essen angeboten.
 
 ### Die Frist deiner Kita eintragen
 Die Frist steht in der KitaPlus-App unter *Verpflegung → Hilfe → Bestellfristen*, zum Beispiel:
@@ -19,12 +19,10 @@ Die Frist steht in der KitaPlus-App unter *Verpflegung → Hilfe → Bestellfris
 
 Trage sie unter *Einstellungen → Geräte & Dienste → KitaPlus → Konfigurieren* ein:
 
-| Feld | Beispiel (obige Kita) | Bedeutung |
-|---|---|---|
-| Bestellfrist: Tage vor dem Essen | `1` | `0` heißt am Tag selbst. Leer lassen, wenn du sie nicht kennst. |
-| Bestellfrist: Uhrzeit | `11:00` | Zeitpunkt, zu dem die Bestellung schließt. |
-| Nur Werktage zählen | aus | Einschalten, wenn die Kita Samstag und Sonntag nicht mitzählt (Montag schließt dann am Freitag). Ob das bei dir so ist, siehst du im Beispielsatz der App an einem Montag. |
-| Erinnerung vor der Frist (Minuten) | `120` | Wie lange vor der Frist erinnert wird. `0` schaltet die Erinnerung aus. |
+- **Bestellfrist: Tage vor dem Essen** (Beispiel: `1`) — `0` heißt am Tag selbst. Leer lassen, wenn du sie nicht kennst.
+- **Bestellfrist: Uhrzeit** (Beispiel: `11:00`) — Zeitpunkt, zu dem die Bestellung schließt.
+- **Nur Werktage zählen** (Beispiel: aus) — Einschalten, wenn die Kita Samstag und Sonntag nicht mitzählt (Montag schließt dann am Freitag). Ob das bei dir so ist, siehst du im Beispielsatz der App an einem Montag.
+- **Erinnerung vor der Frist (Minuten)** (Beispiel: `120`) — Wie lange vor der Frist erinnert wird. `0` schaltet die Erinnerung aus.
 
 Mit der Frist passiert Folgendes:
 - Der **Bestellstatus** springt **genau zur Frist** auf „Frist verpasst“, auch wenn der letzte Abruf älter ist.
@@ -39,4 +37,3 @@ Nach verpasster Frist fordern Blueprint und Dashboard **nicht** zum Bestellen au
 **Ereignis `kitaplus_order_deadline`:** `child`, `child_id`, `day`, `days_ahead`, `weekday` (0 = Montag), `deadline`, `minutes_left` und `fresh` (`false`, wenn KitaPlus gerade nicht erreichbar war und der letzte Stand verwendet wurde).
 
 > Diese Seite spiegelt die Projektdokumentation. Maßgeblich ist das [README](https://github.com/dbl-mm/ha-kitaplus/blob/main/README.md) im Repository.
-

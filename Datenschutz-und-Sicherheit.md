@@ -7,4 +7,3 @@
 - Schwachstellen bitte privat melden, siehe [SECURITY.md](SECURITY.md).
 
 > Diese Seite spiegelt die Projektdokumentation. Maßgeblich ist das [README](https://github.com/dbl-mm/ha-kitaplus/blob/main/README.md) im Repository.
-
