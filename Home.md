@@ -1,6 +1,13 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dbl-mm/ha-kitaplus/main/custom_components/kitaplus/brand/dark_logo@2x.png">
+  <img src="https://raw.githubusercontent.com/dbl-mm/ha-kitaplus/main/custom_components/kitaplus/brand/logo@2x.png" alt="KitaPlus Logo" width="96" align="left">
+</picture>
+
 # KitaPlus für Home Assistant
 
 Inoffizielle Home-Assistant-Integration für die **kitaplus Eltern-App** (eltern.kitaplus.de). Sie zeigt Schwarzes Brett, Postfach, Termine und Schließtage, Speiseplan und Bestellungen sowie den Verpflegungs-Kontostand in Home Assistant an.
+
+<br clear="left">
 
 > **Wichtig, bitte lesen**
 > - Dieses Projekt ist **nicht** von kitaplus und steht in keiner Verbindung zu kitaplus oder deiner Kita.
