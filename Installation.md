@@ -1,5 +1,12 @@
 # Installation
 
+1. In HACS das Repository `https://github.com/dbl-mm/ha-kitaplus` als **Integration** hinzufügen und **KitaPlus** installieren, dann Home Assistant neu starten.
+2. **Einstellungen → Geräte & Dienste → Integration hinzufügen → KitaPlus**, mit deinem KitaPlus-Zugang anmelden (E-Mail und Passwort, bei Bedarf Zwei-Faktor-Code).
+3. Unter **Konfigurieren** die **Bestellfrist deiner Kita** eintragen, damit „Frist verpasst“ und Erinnerungen stimmen. [Wie das geht](Bestellfristen).
+4. Ein [Blueprint](Blueprints) importieren und das [Dashboard](Dashboards) einfügen.
+
+## HACS und manuell
+
 ### HACS (empfohlen)
 1. HACS → ⋮ → **Benutzerdefinierte Repositories** → `https://github.com/dbl-mm/ha-kitaplus`, Kategorie **Integration**.
 2. „KitaPlus“ installieren und Home Assistant neu starten.
@@ -26,4 +33,3 @@ Was jede Version ändert, steht im [Changelog](CHANGELOG.md) und in den [GitHub-
 3. Die gespeicherte Anmeldung wird mit dem Eintrag gelöscht. Falls die KitaPlus-App eine Geräteliste zu deinem Konto anzeigt, kannst du dort den Eintrag „Home Assistant“ entfernen (nicht geprüft).
 
 > Diese Seite spiegelt die Projektdokumentation. Maßgeblich ist das [README](https://github.com/dbl-mm/ha-kitaplus/blob/main/README.md) im Repository.
-
