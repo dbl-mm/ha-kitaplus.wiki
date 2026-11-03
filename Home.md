@@ -11,6 +11,8 @@ Inoffizielle Home-Assistant-Integration für die **kitaplus Eltern-App** (eltern
 > - Die Nutzung geschieht **auf eigene Verantwortung**. Prüfe, ob die Nutzungsbedingungen deiner Kita bzw. von kitaplus eine solche Nutzung erlauben.
 > - Die Integration ist **nur lesend**. Es wird nichts bestellt, gebucht, abbestellt oder gemeldet.
 
+[English version](Home-en)
+
 ## Wo geht es weiter?
 
 - [Installation](Installation)
