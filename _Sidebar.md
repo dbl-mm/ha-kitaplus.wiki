@@ -14,5 +14,12 @@
 
 - [Start](Home-en)
 - [Installation](Installation-en)
+- [Setup and sign-in](Setup-en)
+- [Order deadlines](Order-deadlines-en)
+- [Blueprints](Blueprints-en)
+- [Dashboards](Dashboards-en)
+- [Troubleshooting](Troubleshooting-en)
+- [Privacy & security](Privacy-and-security-en)
+- [Development](Development-en)
 
 [Repository](https://github.com/dbl-mm/ha-kitaplus)

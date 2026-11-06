@@ -4,7 +4,7 @@
 
 [Deutsche Startseite](Home)
 
-Unofficial, read-only Home Assistant integration for the **kitaplus parent app** (eltern.kitaplus.de), used by many German day-care centres (Kitas). It shows the bulletin board, the mailbox, appointments and closure days, the meal plan and orders, and the meal account balance in Home Assistant. The detailed wiki pages are in German; this page and [Installation](Installation-en) are the English entry points.
+Unofficial, read-only Home Assistant integration for the **kitaplus parent app** (eltern.kitaplus.de), used by many German day-care centres (Kitas). It shows the bulletin board, the mailbox, appointments and closure days, the meal plan and orders, and the meal account balance in Home Assistant. Every wiki page has an English counterpart, see the sidebar.
 
 > **Important, please read**
 > - This project is **not** made by kitaplus and has no connection to kitaplus or your Kita.
@@ -16,8 +16,8 @@ Unofficial, read-only Home Assistant integration for the **kitaplus parent app**
 
 1. In HACS search for **KitaPlus**, download it and restart Home Assistant. (If it does not show up in the search yet: [Installation](Installation-en).)
 2. **Settings → Devices & services → Add integration → KitaPlus** and sign in with your KitaPlus account (e-mail and password, plus the two-factor code if needed).
-3. Under **Configure** enter **your Kita's order deadline** so that "deadline missed" and the reminders are right (German page: [Bestellfristen](Bestellfristen)).
-4. Import a [blueprint](Blueprints) and add the [dashboard](Dashboards). Both are available in German and the dashboards also in English.
+3. Under **Configure** enter **your Kita's order deadline** so that "deadline missed" and the reminders are right ([Order deadlines](Order-deadlines-en)).
+4. Import a [blueprint](Blueprints-en) and add the [dashboard](Dashboards-en). The blueprints are in German, the dashboards come in German and English.
 
 ## What you get
 

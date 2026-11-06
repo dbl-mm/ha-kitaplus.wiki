@@ -1,0 +1,34 @@
+# Setup and sign-in (English)
+
+[Deutsch](Einrichtung)
+
+Fields of the setup:
+
+- **E-mail address**: the e-mail of your KitaPlus parent account. It is sent exactly as you type it.
+- **Password**: your KitaPlus password. It is used only to sign in and is **never stored**.
+- **Code**: only if your account uses two-factor: the code from the authenticator app or the e-mail.
+
+**Passkeys do not work.** If you have only signed in with a passkey so far, set a password in the KitaPlus app as well.
+
+**To protect your account:**
+- Every click on "Submit" is **exactly one** sign-in attempt. There are no automatic retries.
+- After **2 failed attempts** the setup stops and **pauses for 15 minutes**, even if you reopen the dialog. Reason: KitaPlus can lock accounts after too many failed attempts, and only **the Kita management** can unlock one.
+- KitaPlus' own message is shown to you unchanged, together with the counter ("Failed attempt 1 of 2").
+- Server errors or maintenance at KitaPlus are recognised and **not** counted as wrong passwords.
+- If the session later expires or is rejected, **the integration stops polling** and shows exactly what happened under **Settings → Repairs**. It does not sign in again by itself.
+
+### Options
+**Settings → Devices & services → KitaPlus → Configure:**
+
+- **Polling interval** (default: 30 minutes): how often Home Assistant asks KitaPlus (15 to 240 minutes). Less than 15 is not allowed, to go easy on the servers.
+
+### Reconfigure
+**⋮ → Reconfigure** lets you sign in again or change the e-mail address. Only **the same KitaPlus account** is accepted; a different account is rejected and nothing is changed. The same protection rules apply as in the setup.
+
+## Data updates
+
+The integration asks KitaPlus at the set interval (every 30 minutes by default). One run consists of a few read requests: appointments for this and the next month, the meal plan for the next 14 days per child, bulletin board, mailbox and accounts. The list of children is reloaded only once a day. Before the first fetch after a restart, the access token is renewed with the stored refresh token. **No password** is needed for that.
+
+"Today" and "tomorrow" values are recalculated at midnight, without a new request.
+
+> This page mirrors the project documentation. The [README](https://github.com/dbl-mm/ha-kitaplus/blob/main/README.en.md) in the repository is authoritative.
