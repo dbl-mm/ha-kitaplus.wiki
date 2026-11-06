@@ -2,7 +2,16 @@
 
 [Deutsch](Dashboards)
 
-A deliberately calm dashboard in the new sections layout, using only built-in cards, in German and English: **Heute** (today: one status card that says what matters, Kita, meals per child, board, mailbox, appointments, balance), **Wand** (wall: tablet, three columns) and **Kalender** (calendar). Plus single cards to paste into your own dashboard. Setup in two minutes: [dashboards/README.md](https://github.com/dbl-mm/ha-kitaplus/blob/main/dashboards/README.md). The English file is [`kitaplus_en.yaml`](https://github.com/dbl-mm/ha-kitaplus/blob/main/dashboards/kitaplus_en.yaml). The design rules are in [docs/dashboards.md](https://github.com/dbl-mm/ha-kitaplus/blob/main/docs/dashboards.md) (German). If you want a designer to style it: [designer briefing](https://github.com/dbl-mm/ha-kitaplus/blob/main/docs/designer-briefing.md) (German).
+A deliberately calm dashboard in the new sections layout, using only built-in cards, in German and English.
+
+**Easiest: let the integration build the dashboard.** It knows your children and the real entity ids and builds a dashboard that needs no replacing:
+1. *Developer tools → Actions → "KitaPlus: Create dashboard"* (`kitaplus.dashboard_yaml`) and **Perform action**.
+2. Copy the `yaml` from the response.
+3. *Settings → Dashboards → Add dashboard → open it → ⋮ → Edit → ⋮ → Raw configuration editor*, delete everything, paste, save.
+
+The action only reads: it creates nothing and sends nothing to KitaPlus. The language of the texts is the one of Home Assistant; the field *Language* lets you choose German or English. If a child joins later, run it again. After the setup Home Assistant shows you a hint about it once.
+
+Without the action there are templates to adapt yourself: **Heute** (today: one status card that says what matters, Kita, meals per child, board, mailbox, appointments, balance), **Wand** (wall: tablet, three columns) and **Kalender** (calendar). Plus single cards to paste into your own dashboard. Setup in two minutes: [dashboards/README.md](https://github.com/dbl-mm/ha-kitaplus/blob/main/dashboards/README.md). The English file is [`kitaplus_en.yaml`](https://github.com/dbl-mm/ha-kitaplus/blob/main/dashboards/kitaplus_en.yaml). The design rules are in [docs/dashboards.md](https://github.com/dbl-mm/ha-kitaplus/blob/main/docs/dashboards.md) (German). If you want a designer to style it: [designer briefing](https://github.com/dbl-mm/ha-kitaplus/blob/main/docs/designer-briefing.md) (German).
 
 ## What it looks like
 
