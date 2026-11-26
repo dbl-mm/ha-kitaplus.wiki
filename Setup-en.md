@@ -28,6 +28,8 @@ KitaPlus allows only **one active session** per account. Signing in to the KitaP
 - **Polling interval** (default: 30 minutes): how often Home Assistant asks KitaPlus (15 to 240 minutes). Less than 15 is not allowed, to go easy on the servers.
 - **Count weekends as closed** (default: off): "Closed today" and "Closed tomorrow" normally report only closure days and public holidays from KitaPlus, so they say "Open" on a weekend. With this option they say "Closed" on Saturdays and Sundays (reason: "Weekend"). Note: automations such as the "Schließtag" blueprint then also report every weekend.
 
+- **Show the Kita's contact persons** (default: off): shows name, role, phone and e-mail of your Kita's contact persons as the sensor **Contacts** and as a card in the dashboard (with links to call and write). Off by default, because these are personal data of the staff: without the option they are not even read. With it they are kept out of the database and the diagnostics file. Switching it off removes the sensor. Run the action "KitaPlus: Create dashboard" again afterwards.
+
 ### Reconfigure
 **⋮ → Reconfigure** lets you sign in again or change the e-mail address. Only **the same KitaPlus account** is accepted; a different account is rejected and nothing is changed. The same protection rules apply as in the setup.
 

@@ -26,6 +26,8 @@ KitaPlus erlaubt pro Konto nur **eine aktive Sitzung**. Meldest du dich in der K
 - **Abfrageintervall** (Standard: 30 Minuten) — Wie oft Home Assistant bei KitaPlus nachfragt (15 bis 240 Minuten). Weniger als 15 ist nicht erlaubt, um die Server zu schonen.
 - **Wochenende als geschlossen zählen** (Standard: aus) — „Heute geschlossen“ und „Morgen geschlossen“ melden normalerweise nur Schließtage und Feiertage aus KitaPlus, am Wochenende also „Geöffnet“. Mit dieser Option melden sie samstags und sonntags „Geschlossen“ (Grund: „Wochenende“). Achtung: Automationen wie der Blueprint „Schließtag“ melden dann auch jedes Wochenende.
 
+- **Ansprechpartner der Kita anzeigen** (Standard: aus) — Zeigt Name, Funktion, Telefon und E-Mail der Ansprechpartner deiner Kita als Sensor **Ansprechpartner** und als Karte im Dashboard (mit Links zum Anrufen und Schreiben). Standardmäßig aus, weil es persönliche Daten der Mitarbeitenden sind: Ohne die Option werden sie gar nicht eingelesen. Mit Option landen sie nicht in der Datenbank und nicht in der Diagnose-Datei. Beim Ausschalten wird der Sensor entfernt. Das Dashboard danach mit der Aktion „KitaPlus: Dashboard erzeugen“ neu erzeugen.
+
 ### Neu konfigurieren
 **⋮ → Neu konfigurieren** erlaubt, sich erneut anzumelden oder die E-Mail-Adresse zu ändern. Es wird nur **dasselbe KitaPlus-Konto** akzeptiert; ein anderes Konto wird abgelehnt und nichts verändert. Es gelten dieselben Schutzregeln wie bei der Einrichtung.
 
