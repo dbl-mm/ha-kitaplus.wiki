@@ -16,6 +16,8 @@ Felder der Einrichtung:
 - Läuft die Sitzung später ab oder wird sie abgelehnt, **stoppt die Integration die Abfragen** und zeigt unter **Einstellungen → Reparaturen** genau an, was passiert ist. Sie meldet sich nicht von selbst neu an.
 
 ### Nur eine Sitzung pro Konto
+**Empfehlung: Hol dir bei der Kita-Leitung einen eigenen Eltern-Zugang nur für Home Assistant** (er muss dieselben Kinder sehen). Mehr in den [häufigen Fragen](FAQ).
+
 KitaPlus erlaubt pro Konto nur **eine aktive Sitzung**. Meldest du dich in der KitaPlus-App an, wirft das die Integration raus (Reparatur „Anmeldung abgelehnt“), und eine Anmeldung in Home Assistant wirft die App raus. Das lässt sich in der Integration nicht umgehen. **Abhilfe:** ein zweites Konto nur für Home Assistant. Die Kita-Leitung kann einen weiteren Elternzugang anlegen, er muss dieselben Kinder sehen.
 
 ### Optionen

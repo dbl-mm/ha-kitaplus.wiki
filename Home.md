@@ -17,6 +17,7 @@ Inoffizielle Home-Assistant-Integration für die **kitaplus Eltern-App** (eltern
 
 - [Installation](Installation)
 - [Einrichtung und Anmeldung](Einrichtung)
+- [Häufige Fragen (Abmeldungen, zweiter Zugang)](FAQ)
 - [Bestellfristen](Bestellfristen)
 - [Blueprints](Blueprints)
 - [Dashboards](Dashboards)

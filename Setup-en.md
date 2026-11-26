@@ -18,6 +18,8 @@ Fields of the setup:
 - If the session later expires or is rejected, **the integration stops polling** and shows exactly what happened under **Settings → Repairs**. It does not sign in again by itself.
 
 ### Only one session per account
+**Recommendation: ask the Kita management for a separate parent login just for Home Assistant** (it must see the same children). More in the [FAQ](FAQ-en).
+
 KitaPlus allows only **one active session** per account. Signing in to the KitaPlus app ends the integration's session (repair "Sign-in rejected"), and signing in in Home Assistant ends the app's. The integration cannot work around this. **Workaround:** a second account just for Home Assistant. The Kita management can create another parent login; it must see the same children.
 
 ### Options
