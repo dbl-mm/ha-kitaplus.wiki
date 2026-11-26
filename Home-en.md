@@ -14,7 +14,7 @@ Unofficial, read-only Home Assistant integration for the **kitaplus parent app**
 
 ## Quick start
 
-1. In HACS search for **KitaPlus**, download it and restart Home Assistant. (If it does not show up in the search yet: [Installation](Installation-en).)
+1. In the **Marketplace** of Home Assistant search for **KitaPlus**, download it and restart Home Assistant. (If it does not show up in the search yet: [Installation](Installation-en).)
 2. **Settings → Devices & services → Add integration → KitaPlus** and sign in with your KitaPlus account (e-mail and password, plus the two-factor code if needed).
 3. Under **Configure** enter **your Kita's order deadline** so that "deadline missed" and the reminders are right ([Order deadlines](Order-deadlines-en)).
 4. Import a [blueprint](Blueprints-en) and add the [dashboard](Dashboards-en). The blueprints are in German, the dashboards come in German and English.

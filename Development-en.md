@@ -17,7 +17,7 @@ python3 scripts/bump_version.py 0.2.0        # sets the version in manifest.json
 # extend CHANGELOG.md, commit and push, then:
 git tag v0.2.0 && git push origin v0.2.0     # starts .github/workflows/release.yml
 ```
-The workflow checks that the tag matches `manifest.json`, runs the tests, builds `kitaplus.zip` and creates the GitHub release. Only then does the update appear in HACS.
+The workflow checks that the tag matches `manifest.json`, runs the tests, builds `kitaplus.zip` and creates the GitHub release. Only then does the update appear in the Marketplace (or HACS).
 
 ### Versions in blueprints and dashboards
 Every blueprint ends its description with "Version X · benötigt KitaPlus ab Y · Home Assistant ab Z" (needs KitaPlus from Y, Home Assistant from Z), and every dashboard file starts with a comment "Version X · benötigt KitaPlus ab Y". X is the version of the release the file comes from. Y is the oldest version of the integration the file works with. After updating the integration, check whether you should re-import the blueprints and the dashboard too: if the file shows a newer version than yours, importing again helps. `bump_version.py` writes these details, and the tests fail if one is out of date.
