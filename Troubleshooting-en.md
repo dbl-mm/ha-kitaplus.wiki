@@ -4,7 +4,7 @@
 
 What you see and what it means:
 
-- **Repair "Anmeldung abgelehnt" (sign-in rejected)**: KitaPlus rejected the stored session. Check your password in the KitaPlus app and sign in once more via **⋮ → Reconfigure**. Do not try several times.
+- **Repair "Anmeldung abgelehnt" (sign-in rejected)**: KitaPlus rejected the stored session. Most common cause: you signed in to the KitaPlus app, because only one session per account is allowed (see [Setup](Setup-en)). Check your password in the KitaPlus app and sign in once more via **⋮ → Reconfigure**. Do not try several times.
 - **Repair "Zugang gesperrt" (access locked)**: KitaPlus locked the account. Only **the Kita management** can unlock it. Home Assistant stops polling.
 - **"Paused for 15 minutes"**: too many failed attempts. This protects your account. Check your credentials in the KitaPlus app and try afterwards.
 - **Message about maintenance**: not a password problem. Home Assistant tries again automatically later.

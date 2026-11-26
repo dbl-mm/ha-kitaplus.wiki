@@ -2,7 +2,7 @@
 
 Was du siehst und was es bedeutet:
 
-- **Reparatur „Anmeldung abgelehnt“** — KitaPlus hat die gespeicherte Sitzung abgelehnt. Prüfe dein Passwort in der KitaPlus-App und melde dich über **⋮ → Neu konfigurieren** einmal neu an. Nicht mehrfach probieren.
+- **Reparatur „Anmeldung abgelehnt“** — KitaPlus hat die gespeicherte Sitzung abgelehnt. Häufigste Ursache: Du hast dich in der KitaPlus-App angemeldet, denn pro Konto gilt nur eine Sitzung (siehe [Einrichtung](Einrichtung)). Prüfe dein Passwort in der KitaPlus-App und melde dich über **⋮ → Neu konfigurieren** einmal neu an. Nicht mehrfach probieren.
 - **Reparatur „Zugang gesperrt“** — KitaPlus hat das Konto gesperrt. Nur die **Kita-Leitung** kann entsperren. Home Assistant fragt nichts mehr ab.
 - **„Pausiert für 15 Minuten“** — Zu viele Fehlversuche. Das schützt dein Konto. Prüfe die Zugangsdaten in der KitaPlus-App und versuche es danach.
 - **Meldung über Wartungsarbeiten** — Kein Passwortproblem. Home Assistant versucht es später automatisch erneut.
