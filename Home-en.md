@@ -21,8 +21,8 @@ Unofficial, read-only Home Assistant integration for the **kitaplus parent app**
 
 ## What you get
 
-- **Bulletin board** and **mailbox** with the latest posts and messages, **pending replies** with their deadline
-- **Calendars** for appointments, closure days (including public holidays) and ordered meals, **upcoming dates**
+- **Bulletin board** and **mailbox** with the latest posts and messages, including text, deadlines, an attached appointment and the options you chose in a survey; **pending replies** with their deadline
+- **Calendars** for appointments, closure days (including public holidays) and ordered meals, **upcoming dates** (with the description of each appointment)
 - **Kita closed today / tomorrow** with the reason
 - **Meals** per child: today, tomorrow, order status (ordered, open, deadline missed, no meal), next order deadline; the **meal account balance**
 - **Events** for new posts, new messages and an approaching order deadline, to build automations

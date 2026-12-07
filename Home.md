@@ -40,9 +40,9 @@ Inoffizielle Home-Assistant-Integration für die **kitaplus Eltern-App** (eltern
 
 ## Funktionen
 
-- **Schwarzes Brett:** neuester Titel, die letzten 5 Beiträge als Attribut `posts`
-- **Postfach:** Anzahl der Nachrichten, die letzten 5 als Attribut `messages`; **Offene Rückmeldungen**: Nachrichten, die bestätigt werden müssen, mit Frist
-- **Kalender:** **Termine**, **Schließtage** (inkl. Feiertage) und pro Kind **Bestelltes Essen**; **Nächste Termine**: die nächsten Termine und Schließtage in einer Liste (Attribut `entries`)
+- **Schwarzes Brett:** neuester Titel, die letzten 5 Beiträge als Attribut `posts` (mit Text, Anhängen, angehängtem Termin und `ende`, bis wann der Beitrag hängt)
+- **Postfach:** Anzahl der Nachrichten, die letzten 5 als Attribut `messages` (mit Text, Rückmeldefrist, „beantwortet“ und bei Umfragen den Optionen mit deiner Auswahl); **Offene Rückmeldungen**: Nachrichten, die bestätigt werden müssen, mit Frist
+- **Kalender:** **Termine**, **Schließtage** (inkl. Feiertage) und pro Kind **Bestelltes Essen**; **Nächste Termine**: die nächsten Termine und Schließtage in einer Liste (Attribut `entries`, mit der Beschreibung des Termins)
 - **Kita:** **Heute geschlossen**, **Morgen geschlossen** (Attribut `reason` nennt den Grund, zum Beispiel „Brückentag“); pro Kind **Öffnungszeiten heute**
 - **Speiseplan** (optional, experimentell): Gerichte pro Tag aus dem Speiseplan-PDF am Schwarzen Brett als **Speiseplan heute** und **Speiseplan morgen**, mit Alternative und Allergenen im Attribut (ohne Gewähr)
 - **Gruppe:** pro Kind die Stammgruppe, dazu wählbare Projektgruppen im Attribut
