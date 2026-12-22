@@ -39,4 +39,11 @@ Die Integration fragt KitaPlus im eingestellten Intervall ab (Standard alle 30 M
 
 „Heute“- und „Morgen“-Werte werden um Mitternacht neu berechnet, ohne dass eine neue Abfrage nötig ist.
 
+### Jetzt aktualisieren
+
+1. Öffne **Entwicklerwerkzeuge → Aktionen** und wähle **Entität aktualisieren** (`homeassistant.update_entity`).
+2. Wähle den KitaPlus-Sensor **Postfach** des gewünschten Kontos als Ziel und führe die Aktion aus.
+
+Der Abruf aktualisiert auch die übrigen regelmäßig abgefragten Daten des Kontos, etwa das Schwarze Brett. Dieselbe Aktion funktioniert in Automationen.
+
 > Diese Seite spiegelt die Projektdokumentation. Maßgeblich ist das [README](https://github.com/dbl-mm/ha-kitaplus/blob/main/README.md) im Repository.

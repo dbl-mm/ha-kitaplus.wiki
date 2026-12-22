@@ -41,4 +41,11 @@ The integration asks KitaPlus at the set interval (every 30 minutes by default).
 
 "Today" and "tomorrow" values are recalculated at midnight, without a new request.
 
+### Refresh now
+
+1. Open **Developer tools → Actions** and select **Update entity** (`homeassistant.update_entity`).
+2. Select the KitaPlus **Mailbox** sensor for the account as the target and run the action.
+
+This also refreshes the other regularly polled data for the account, such as the bulletin board. You can use the same action in automations.
+
 > This page mirrors the project documentation. The [README](https://github.com/dbl-mm/ha-kitaplus/blob/main/README.en.md) in the repository is authoritative.

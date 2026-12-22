@@ -23,4 +23,10 @@ Without the action there are templates to adapt yourself: **Heute** (today: one 
 
 If a file is attached to a bulletin board post or a message (often the menu plan as a PDF), the dashboard shows "Anhang: …" (attachment) as a link on the latest post. It opens the file in a new tab; the integration fetches it with your KitaPlus sign-in. The links are **signed by Home Assistant and expire**, they are not permanent public addresses. PDFs and images are displayed, other file types are only offered as a download. The names are also in the attribute `attachments` of the **Bulletin board** and **Mailbox** sensors.
 
+**Download images and PDFs (option not yet released)**
+
+1. Once you have a version with this option, open **Settings → Devices & services → KitaPlus → Configure**.
+2. Enable **Always download attachments** and save. This setting is off by default and applies to the selected account.
+3. Tap the attachment again in your existing dashboard. On Android, open the downloaded file from Downloads in a gallery or PDF app to zoom in.
+
 > This page mirrors the project documentation. The [README](https://github.com/dbl-mm/ha-kitaplus/blob/main/README.en.md) in the repository is authoritative.
