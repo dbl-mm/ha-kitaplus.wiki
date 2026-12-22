@@ -25,9 +25,9 @@ von einem Designer gestalten lassen möchtest: [Briefing für Designer](https://
 
 Ist an einem Beitrag am Schwarzen Brett oder an einer Nachricht eine Datei angehängt (oft der Menüplan als PDF), zeigt das Dashboard beim neuesten Beitrag „Anhang: …“ als Link. Er öffnet die Datei in einem neuen Tab, die Integration holt sie dafür mit deiner Anmeldung bei KitaPlus. Die Links sind von Home Assistant **signiert und laufen ab**, sie sind keine dauerhaften öffentlichen Adressen. Angezeigt werden PDF und Bilder, andere Dateitypen werden nur zum Download angeboten. Die Namen stehen auch im Attribut `attachments` der Sensoren **Schwarzes Brett** und **Postfach**.
 
-**Bilder und PDFs herunterladen (Option noch nicht veröffentlicht)**
+**Bilder und PDFs herunterladen (ab v0.7.0b2)**
 
-1. Öffne nach der Installation einer Version mit dieser Option **Einstellungen → Geräte & Dienste → KitaPlus → Konfigurieren**.
+1. Öffne nach dem Update auf [v0.7.0b2](https://github.com/dbl-mm/ha-kitaplus/releases/tag/v0.7.0b2) oder neuer **Einstellungen → Geräte & Dienste → KitaPlus → Konfigurieren**.
 2. Aktiviere **Anhänge immer herunterladen** und speichere. Die Option ist standardmäßig aus und gilt für das ausgewählte Konto.
 3. Tippe den Anhang im bestehenden Dashboard erneut an. Öffne die heruntergeladene Datei auf Android aus den Downloads in einer Galerie oder PDF-App, um zu zoomen.
 
